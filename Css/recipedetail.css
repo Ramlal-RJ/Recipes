@@ -1,0 +1,107 @@
+/* creamytomatopasta.css */
+
+.recipe-banner-img {
+  height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.banner-title-overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  padding: 30px 24px 20px 32px !important;
+}
+
+.banner-title-overlay h2 {
+  font-size: 28px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.play-btn-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.play-btn-overlay:hover {
+  transform: scale(1.1);
+}
+
+.play-btn-overlay i {
+  font-size: 24px;
+  color: white;
+  margin-left: 4px; /* visually center play icon */
+}
+
+.red-square {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background-color: #C5090C;
+  border-radius: 2px;
+}
+
+.ingredients-list li {
+  font-size: 15.2px;
+  color: #1a1a1a;
+}
+
+.section-title {
+  font-size: 18.4px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-top: 48px;
+  margin-bottom: 24px;
+}
+
+.step-label {
+  font-size: 15.2px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.step-desc {
+  font-size: 13.6px;
+  color: #a86c67;
+}
+
+/* Recipe Details */
+.detail-label {
+  font-size: 13.6px;
+  color: #a86c67;
+}
+
+.detail-value {
+  font-size: 13.6px;
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+.feature-divider {
+  border-color: rgba(168, 108, 103, 0.2) !important;
+}
+
+@media (max-width: 768px) {
+  .recipe-banner-img {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .custom-search-input {
+    width: 100%;
+  }
+  .footer-links {
+    gap: 24px;
+    flex-direction: column;
+    align-items: center;
+  }
+}

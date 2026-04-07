@@ -1,0 +1,57 @@
+/* Css/favourites.css */
+
+.favorite-list-item {
+  padding: 10px 0;
+  transition: transform 0.2s ease;
+}
+
+.favorite-list-img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.favorite-list-title {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.favorite-list-subtitle {
+  color: #a38989;
+  font-size: 0.95rem;
+}
+
+.remove-list-btn {
+  background-color: #df9e98 !important;
+  color: #2b1f1f !important;
+  border: none;
+  border-radius: 24px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 8px 24px !important;
+  display: flex;
+  align-items: center;
+}
+
+.remove-list-btn i {
+  font-size: 0.9rem;
+  color: #4a3434;
+}
+
+.remove-list-btn:hover {
+  background-color: #d18d87 !important;
+}
+
+@media (max-width: 768px) {
+  .custom-search-input {
+    width: 100%;
+  }
+  .footer-links {
+    gap: 24px;
+    flex-direction: column;
+    align-items: center;
+  }
+}

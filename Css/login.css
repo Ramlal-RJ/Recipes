@@ -1,0 +1,125 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f3e9e9; /* Light rose milk tone matching the image */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.logo-box {
+  background-color: #C5090C;
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+}
+
+.custom-search-input {
+  background-color: #fbebeb; /* Soft pink */
+  border: 1px solid #edcbcb;
+  color: #C5090C;
+  border-radius: 8px;
+  width: 250px;
+}
+
+.custom-search-input::placeholder {
+  color: #C5090C;
+  opacity: 0.8;
+}
+
+.custom-search-input:focus {
+  background-color: #fbebeb;
+  border-color: #C5090C;
+  box-shadow: 0 0 0 3.2px rgba(197, 9, 12, 0.2);
+  outline: none;
+}
+
+.custom-placeholder-color {
+  color: #C5090C;
+  font-size: 14.4px;
+}
+
+.custom-btn {
+  background-color: #C5090C;
+  border-color: #C5090C;
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.custom-btn:hover, .custom-btn:focus, .custom-btn:active {
+  background-color: #9c0709 !important;
+  border-color: #9c0709 !important;
+  color: white !important;
+  box-shadow: 0 0 0 3.2px rgba(197, 9, 12, 0.4) !important;
+}
+
+/* Forms */
+.form-wrapper {
+  margin-top: 112px;
+  margin-bottom: 112px;
+}
+
+.heading-text {
+  color: #1a1a1a;
+  font-size: 32px;
+}
+
+.custom-input {
+  background-color: #f8f6f4; /* Very faint beige */
+  border: 1px solid #e4d7d7;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.custom-input::placeholder {
+  color: #b0a3a3;
+}
+
+.custom-input:focus {
+  background-color: #ffffff;
+  border-color: #C5090C;
+  box-shadow: 0 0 0 3.2px rgba(197, 9, 12, 0.15);
+}
+
+.form-label {
+  font-size: 15.2px;
+  color: #2b2b2b;
+}
+
+/* Footer */
+.custom-footer {
+  background-color: #EB9B94; /* Rose/Peach footer color */
+}
+
+.footer-links {
+  gap: 80px;
+}
+
+.custom-footer a:hover {
+  text-decoration: underline !important;
+}
+
+
+@media (max-width: 768px) {
+  .custom-search-input {
+    width: 100%;
+  }
+  .footer-links {
+    gap: 24px;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-wrapper {
+    margin-top: 48px;
+    margin-bottom: 48px;
+  }
+  .heading-text {
+    font-size: 24px;
+  }
+}

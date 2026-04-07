@@ -1,0 +1,11 @@
+
+@media (max-width: 768px) {
+  .custom-search-input {
+    width: 100%;
+  }
+  .footer-links {
+    gap: 24px;
+    flex-direction: column;
+    align-items: center;
+  }
+}

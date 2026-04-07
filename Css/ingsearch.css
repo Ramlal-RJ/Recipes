@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f3e9e9; /* Light rose milk tone matching the image */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.logo-box {
+  background-color: #C5090C;
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+}
+
+.nav-link.active-link {
+  color: #C5090C !important;
+  font-weight: 600 !important;
+}
+
+.custom-search-input {
+  background-color: #fbebeb; /* Soft pink */
+  border: 1px solid #edcbcb;
+  color: #C5090C;
+  border-radius: 8px;
+  width: 250px;
+}
+
+.custom-search-input::placeholder {
+  color: #C5090C;
+  opacity: 0.8;
+}
+
+.custom-search-input:focus {
+  background-color: #fbebeb;
+  border-color: #C5090C;
+  box-shadow: 0 0 0 0.2rem rgba(197, 9, 12, 0.2);
+  outline: none;
+}
+
+.custom-placeholder-color {
+  color: #C5090C;
+  font-size: 0.9rem;
+}
+
+.custom-btn {
+  background-color: #C5090C;
+  border-color: #C5090C;
+  color: white;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.custom-btn:hover, .custom-btn:focus, .custom-btn:active {
+  background-color: #9c0709 !important;
+  border-color: #9c0709 !important;
+  color: white !important;
+  box-shadow: 0 0 0 0.2rem rgba(197, 9, 12, 0.4) !important;
+}
+
+/* Page Specifics */
+.page-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 3rem;
+  margin-top: 3rem;
+}
+
+.form-label {
+  font-size: 1rem;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.ingredient-input {
+  background-color: #ffffff;
+  border: 1px solid #e4d7d7;
+  border-radius: 6px;
+  font-size: 1rem;
+  max-width: 450px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.ingredient-input::placeholder {
+  color: #b0a3a3;
+}
+
+.ingredient-input:focus {
+  border-color: #C5090C;
+  box-shadow: 0 0 0 0.2rem rgba(197, 9, 12, 0.15);
+  outline: none;
+}
+
+/* Footer */
+.custom-footer {
+  background-color: #EB9B94; /* Rose/Peach footer color */
+  margin-top: auto;
+}
+
+.footer-links {
+  gap: 5rem;
+}
+
+.custom-footer a:hover {
+  text-decoration: underline !important;
+}
+
+@media (max-width: 768px) {
+  .custom-search-input {
+    width: 100%;
+  }
+  .footer-links {
+    gap: 24px;
+    flex-direction: column;
+    align-items: center;
+  }
+}

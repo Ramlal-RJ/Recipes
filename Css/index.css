@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f3e9e9; /* Light rose milk tone matching the image */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.logo-box {
+  background-color: #C5090C;
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+}
+
+.nav-link.active-link {
+  color: #C5090C !important;
+  font-weight: 600 !important;
+}
+
+.custom-search-input {
+  background-color: #fbebeb; /* Soft pink */
+  border: 1px solid #edcbcb;
+  color: #C5090C;
+  border-radius: 8px;
+  width: 250px;
+}
+
+.custom-search-input::placeholder {
+  color: #C5090C;
+  opacity: 0.8;
+}
+
+.custom-search-input:focus {
+  background-color: #fbebeb;
+  border-color: #C5090C;
+  box-shadow: 0 0 0 3.2px rgba(197, 9, 12, 0.2);
+  outline: none;
+}
+
+.custom-placeholder-color {
+  color: #C5090C;
+  font-size: 14.4px;
+}
+
+.custom-btn {
+  background-color: #C5090C;
+  border-color: #C5090C;
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.custom-btn:hover, .custom-btn:focus, .custom-btn:active {
+  background-color: #9c0709 !important;
+  border-color: #9c0709 !important;
+  color: white !important;
+  box-shadow: 0 0 0 3.2px rgba(197, 9, 12, 0.4) !important;
+}
+
+/* Hero Section */
+.hero-wrapper {
+  margin-top: 16px;
+  margin-bottom: 48px;
+  height: 480px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  background: url('../images/img_16e1c47c.jpg') center center / cover no-repeat;
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.35);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 44.8px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.hero-subtitle {
+  font-size: 17.6px;
+  font-weight: 400;
+  margin-bottom: 32px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.hero-search-box {
+  background-color: white;
+  border-radius: 6px;
+  max-width: 550px;
+  width: 100%;
+  padding: 6.4px;
+}
+
+.hero-search-input {
+  border: none;
+  background: transparent;
+  font-size: 15.2px;
+  color: #333;
+}
+
+.hero-search-input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* Section Headings */
+.section-heading {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+  margin-top: 32px;
+}
+
+/* Recipe Cards */
+.recipe-card-img {
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.recipe-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 3.2px;
+}
+
+.recipe-subtitle {
+  font-size: 13.6px;
+  color: #7b7070;
+  margin-bottom: 0;
+}
+
+/* Features Section */
+.feature-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: none;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 4.8px;
+}
+
+.feature-text {
+  font-size: 13.6px;
+  color: #8c8282;
+  margin-bottom: 0;
+  line-height: y;
+}
+
+/* Footer */
+.custom-footer {
+  background-color: #EB9B94; /* Rose/Peach footer color */
+  margin-top: 80px;
+}
+
+.footer-links {
+  gap: 80px;
+}
+
+.custom-footer a:hover {
+  text-decoration: underline !important;
+}
+
+
+
+@media (max-width: 768px) {
+  .custom-search-input {
+    width: 100%;
+  }
+  .footer-links {
+    gap: 24px;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-wrapper {
+    height: auto;
+    padding: 60px 20px;
+  }
+  .hero-title {
+    font-size: 32px;
+  }
+  .hero-subtitle {
+    margin-bottom: 20px;
+  }
+  .hero-search-box {
+    background-color: transparent !important;
+  }
+  .hero-search-input {
+    background-color: white !important;
+    padding: 10px;
+    border-radius: 6px;
+  }
+}
